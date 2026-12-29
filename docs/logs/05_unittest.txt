@@ -1,0 +1,55 @@
+test_blank_and_invalid_rows_skipped (test_data_reader.TestDataReader.test_blank_and_invalid_rows_skipped) ... ok
+test_field_alias_and_alias_label (test_data_reader.TestDataReader.test_field_alias_and_alias_label) ... ok
+test_missing_file_raises (test_data_reader.TestDataReader.test_missing_file_raises) ... ok
+test_read_gbk_csv_auto_detect (test_data_reader.TestDataReader.test_read_gbk_csv_auto_detect) ... ok
+test_read_utf8_bom_csv (test_data_reader.TestDataReader.test_read_utf8_bom_csv) ... ok
+test_statistics (test_data_reader.TestDataReader.test_statistics) ... ok
+test_txt_file_with_tab_label (test_data_reader.TestDataReader.test_txt_file_with_tab_label) ... ok
+test_accuracy_above_baseline (test_end_to_end.TestEndToEnd.test_accuracy_above_baseline) ... ok
+test_confidence_in_range (test_end_to_end.TestEndToEnd.test_confidence_in_range) ... ok
+test_export_files_created (test_end_to_end.TestEndToEnd.test_export_files_created) ... ok
+test_model_save_and_load (test_end_to_end.TestEndToEnd.test_model_save_and_load) ... ok
+test_predict_text_without_label (test_end_to_end.TestEndToEnd.test_predict_text_without_label) ... ok
+test_read_real_dataset_head (test_end_to_end.TestEndToEnd.test_read_real_dataset_head) ... ok
+test_results_count_matches_input (test_end_to_end.TestEndToEnd.test_results_count_matches_input) ... ok
+test_tune_weights_returns_valid_range (test_end_to_end.TestEndToEnd.test_tune_weights_returns_valid_range) ... ok
+test_alpha_changes_smoothing_not_prediction (test_naive_bayes.TestNaiveBayes.test_alpha_changes_smoothing_not_prediction) ... ok
+test_fit_empty_raises (test_naive_bayes.TestNaiveBayes.test_fit_empty_raises) ... ok
+test_fit_length_mismatch_raises (test_naive_bayes.TestNaiveBayes.test_fit_length_mismatch_raises) ... ok
+test_predict_before_fit_raises (test_naive_bayes.TestNaiveBayes.test_predict_before_fit_raises) ... ok
+test_predict_negative (test_naive_bayes.TestNaiveBayes.test_predict_negative) ... ok
+test_predict_positive (test_naive_bayes.TestNaiveBayes.test_predict_positive) ... ok
+test_probabilities_sum_to_one (test_naive_bayes.TestNaiveBayes.test_probabilities_sum_to_one) ... ok
+test_save_and_load_consistent (test_naive_bayes.TestNaiveBayes.test_save_and_load_consistent) ... ok
+test_top_features_filtered_by_candidates (test_naive_bayes.TestNaiveBayes.test_top_features_filtered_by_candidates) ... ok
+test_unseen_words_use_smoothing (test_naive_bayes.TestNaiveBayes.test_unseen_words_use_smoothing) ... ok
+test_accuracy (test_rule_and_evaluator.TestEvaluator.test_accuracy) ... ok
+test_confusion_matrix (test_rule_and_evaluator.TestEvaluator.test_confusion_matrix) ... ok
+test_length_mismatch_raises (test_rule_and_evaluator.TestEvaluator.test_length_mismatch_raises) ... ok
+test_macro_f1 (test_rule_and_evaluator.TestEvaluator.test_macro_f1) ... ok
+test_per_class_metrics (test_rule_and_evaluator.TestEvaluator.test_per_class_metrics) ... ok
+test_report_contains_metrics (test_rule_and_evaluator.TestEvaluator.test_report_contains_metrics) ... ok
+test_contrast_takes_latter_clause (test_rule_and_evaluator.TestRuleAnalyzer.test_contrast_takes_latter_clause) ... ok
+test_degree_adverb_amplifies (test_rule_and_evaluator.TestRuleAnalyzer.test_degree_adverb_amplifies) ... ok
+test_double_negation_keeps_positive (test_rule_and_evaluator.TestRuleAnalyzer.test_double_negation_keeps_positive) ... ok
+test_empty_text (test_rule_and_evaluator.TestRuleAnalyzer.test_empty_text) ... ok
+test_negation_flips_polarity (test_rule_and_evaluator.TestRuleAnalyzer.test_negation_flips_polarity) ... ok
+test_negative_score_less_than_zero (test_rule_and_evaluator.TestRuleAnalyzer.test_negative_score_less_than_zero) ... ok
+test_no_sentiment_word_scores_zero (test_rule_and_evaluator.TestRuleAnalyzer.test_no_sentiment_word_scores_zero) ... ok
+test_positive_score_greater_than_zero (test_rule_and_evaluator.TestRuleAnalyzer.test_positive_score_greater_than_zero) ... ok
+test_long_sentiment_word_matched_as_whole (test_tokenizer.TestMaxMatch.test_long_sentiment_word_matched_as_whole) ... ok
+test_token_count_not_empty (test_tokenizer.TestMaxMatch.test_token_count_not_empty) ... ok
+test_unknown_char_kept_as_single (test_tokenizer.TestMaxMatch.test_unknown_char_kept_as_single) ... ok
+test_empty_input (test_tokenizer.TestNormalize.test_empty_input) ... ok
+test_full_width_to_half_width (test_tokenizer.TestNormalize.test_full_width_to_half_width) ... ok
+test_whitespace_collapsed (test_tokenizer.TestNormalize.test_whitespace_collapsed) ... ok
+test_bigram_disabled (test_tokenizer.TestTokenize.test_bigram_disabled) ... ok
+test_bigram_feature_prefix (test_tokenizer.TestTokenize.test_bigram_feature_prefix) ... ok
+test_empty_text_returns_empty_list (test_tokenizer.TestTokenize.test_empty_text_returns_empty_list) ... ok
+test_english_marked_with_prefix (test_tokenizer.TestTokenize.test_english_marked_with_prefix) ... ok
+test_sentence_split (test_tokenizer.TestTokenize.test_sentence_split) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 0.069s
+
+OK
