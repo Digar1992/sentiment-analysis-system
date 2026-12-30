@@ -1,10 +1,3 @@
-"""数据模型定义：评论对象、情感标签、预测结果。
-
-设计说明：
-    - Review / PredictionResult 均使用 dataclass 封装数据属性，
-      对外只暴露必要的操作方法（to_dict / __post_init__ 校验），
-      体现“高内聚、低耦合”的面向对象设计原则。
-"""
 from __future__ import annotations
 
 from dataclasses import dataclass, field, asdict
