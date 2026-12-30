@@ -37,7 +37,7 @@
 │   └── demo.txt            # 批量预测演示文本
 ├── tools/
 │   ├── generate_dataset.py  # 语料生成脚本
-├── tests/                  # 50 个单元测试 / 集成测试用例
+├── tests/                  # 50个单元测试/集成测试用例
 ├── models/                 # 训练产物
 └── output/                 # 预测明细、指标摘要、图表
 ```
