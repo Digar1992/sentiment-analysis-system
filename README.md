@@ -1,5 +1,5 @@
-学号：2680201200845
-姓名：林敏军
+- 学号：2680201200845
+- 姓名：林敏军
 
 # 文本情感分析系统
 本系统是一个面向中文影评的情感分析应用，输入一条或一批评论文本，输出“正向/负向”情感判定、判定置信度以及命中情感关键词，并可对整批数据给出准确率、精确率、召回率、F1值与混淆矩阵等评估结果。
@@ -44,31 +44,10 @@
 └── docs/                   # 实验报告与截图
 ```
 
-## 3. 快速开始
 
-```bash
-# 1) 安装依赖（仅需 numpy / matplotlib；Windows 自带字体用于图表中文）
-pip install -r requirements.txt
+## 3. 算法要点
 
-# 2) 生成数据集（已提供 data/reviews.csv，可跳过；重新生成保证可复现）
-python tools/generate_dataset.py --n 2400 --seed 42
-
-# 3) 训练 + 评估 + 生成图表与结果文件
-python main.py train
-
-# 4) 单条预测
-python main.py predict --text "剧情紧凑，演员表演自然，强烈推荐"
-
-# 5) 批量预测
-python main.py predict --file data/demo.txt
-
-# 6) 运行单元测试
-python -m unittest discover -s tests -v
-```
-
-## 4. 算法要点
-
-**多项式朴素贝叶斯**（自实现）
+**多项式朴素贝叶斯**
 
 \[
 P(c\mid x)\propto P(c)\prod_{i=1}^{n}P(t_i\mid c)^{count_i},\qquad
@@ -95,7 +74,7 @@ z=w_{nb}\cdot\log\frac{p_{nb}}{1-p_{nb}}+w_{rule}\cdot score,\qquad p=\sigma(z)
 
 \((w_{nb},w_{rule})\) 在验证集（训练集的 15%）上二维网格搜索确定，测试集完全不参与调参。
 
-## 5. 实验结果（测试集 479 条）
+## 4. 实验结果
 
 | 模型 | 准确率 |
 | --- | --- |
@@ -103,17 +82,4 @@ z=w_{nb}\cdot\log\frac{p_{nb}}{1-p_{nb}}+w_{rule}\cdot score,\qquad p=\sigma(z)
 | 朴素贝叶斯模型 | 87.68% |
 | **融合模型（本系统）** | **88.31%** |
 
-宏平均 F1 = 0.8830；5 折交叉验证平均准确率 88.17%，标准差 0.0065。详细分析见 `docs/实验报告.docx`。
-
-## 6. 版本管理
-
-```bash
-git init
-git add .
-git commit -m "feat: 文本情感分析系统 v1.0（数据读取/规则+贝叶斯融合/评估/导出/测试）"
-```
-
-## 7. 说明
-
-- 语料由 `tools/generate_dataset.py` 按语块组合生成，可完全复现（固定随机种子），并刻意包含转折、否定、程度副词与约 6% 的标注噪声，用于检验算法的鲁棒性；
-- 若替换为真实影评语料（如豆瓣影评），只需保持 `text,label` 两列即可直接训练，代码无需改动。
+宏平均 F1 = 0.8830；5 折交叉验证平均准确率 88.17%，标准差 0.0065。
