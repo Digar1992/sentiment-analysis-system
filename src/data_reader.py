@@ -1,12 +1,3 @@
-"""数据读取模块（对应实验要求中的“数据输入模块”）。
-
-DataReader 负责：
-    1. 自动探测文件编码（UTF-8 / UTF-8-BOM / GBK），避免中文乱码；
-    2. 读取 CSV / TXT 两种格式；
-    3. 字段名自适应（text / content / review / 评论 / 内容），
-       标签列可选（预测场景可以没有 label）；
-    4. 返回 Review 对象列表（列表 + 对象的结构，便于顺序遍历与索引）。
-"""
 from __future__ import annotations
 
 import csv
