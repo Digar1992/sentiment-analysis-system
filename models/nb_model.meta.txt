@@ -1,0 +1,3 @@
+alpha=1.0
+weight_nb=0.6
+weight_rule=0.4

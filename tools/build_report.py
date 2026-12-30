@@ -339,7 +339,7 @@ def main() -> int:
     heading(doc, a, "3.8 Git 版本管理")
     body_par(doc, a, "项目使用 Git 管理版本，按“初始化 → 数据层 → 算法层 → 业务层 → 命令行 → 测试 → 文档”的顺序提交，每次提交只包含一个可独立说明的改动，便于回溯问题引入点。")
     image(doc, a, SHOTS / "run_08_git_log.png", "Git 提交记录", 13.5)
-    body_par(doc, a, "仓库地址（上传后填写）：https://github.com/<用户名>/sentiment-analysis-system ，上传命令为 git remote add origin <仓库地址> 后执行 git push -u origin master。")
+    body_par(doc, a, "代码已推送到 GitHub 代码托管平台，仓库地址：https://github.com/Digar1992/sentiment-analysis-system （公共仓库，可直接访问查看提交历史与完整源码）。")
 
     # ================= 四、结果分析 =================
     a = None
