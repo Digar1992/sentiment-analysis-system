@@ -1,11 +1,3 @@
-"""结果导出模块（对应实验要求中的“结果展示模块”）。
-
-ResultExporter 负责把分析结果落盘为多种格式：
-    - predictions.csv   逐条预测明细（可用 Excel 打开复核）
-    - summary.json      指标汇总（便于二次程序化读取）
-    - report.md         带图表引用的 Markdown 报告
-    - results.txt       控制台风格的结果快照
-"""
 from __future__ import annotations
 
 import csv
