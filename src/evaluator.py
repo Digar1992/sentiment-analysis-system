@@ -1,11 +1,3 @@
-"""模型评估模块。
-
-提供：
-    - 混淆矩阵
-    - 准确率、精确率、召回率、F1（按类别 + 宏平均 + 加权平均）
-    - 文本形式的分类报告（可直接打印或写入文件）
-    - K 折交叉验证（自行实现，不依赖 sklearn）
-"""
 from __future__ import annotations
 
 from dataclasses import dataclass
