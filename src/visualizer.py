@@ -1,11 +1,3 @@
-"""结果可视化模块：把评估结果画成规范图表并保存为 PNG。
-
-图表清单：
-    1. 混淆矩阵热力图
-    2. 单模型 vs 融合模型准确率对比柱状图
-    3. 融合概率分布直方图（观察两类可分性）
-    4. 朴素贝叶斯高权重特征条形图
-"""
 from __future__ import annotations
 
 from pathlib import Path
