@@ -1,12 +1,3 @@
-"""情感词典资源。
-
-三个词典共同定义规则模型的知识来源：
-    SENTIMENT_WORDS  情感词 -> 极性强度（+1 ~ +3 正向，-1 ~ -3 负向）
-    NEGATION_WORDS   否定词（翻转情感极性）
-    DEGREE_WORDS     程度副词 -> 强度系数（放大或削弱情感）
-    STOPWORDS        停用词（不参与特征构建，避免噪声特征）
-"""
-
 # 情感词及其先验强度
 SENTIMENT_WORDS: dict[str, float] = {
     # ---- 正向 ----
